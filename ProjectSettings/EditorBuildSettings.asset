@@ -4,5 +4,14 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Citadel/Courtyards/01 - Saffron Court.unity
+    guid: 051e473ca1306f14b92ad4fb8e4ecdcb
+  - enabled: 1
+    path: Assets/Citadel/Courtyards/02 - The Cistern.unity
+    guid: a60c3c85363e1df428b45f9c9e17ad41
+  - enabled: 1
+    path: Assets/Citadel/Courtyards/03 - Sunward Keep.unity
+    guid: 2b86fda7f36bc3f4a9adf8a1f4bd10c5
   m_configObjects: {}
